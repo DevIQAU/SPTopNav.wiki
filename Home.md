@@ -3,8 +3,10 @@ Welcome to the SPTopNav wiki!
 # Installation
 * Unzip on the Application server
 * Run the following command:
+    `
     Add-SPSolution -LiteralPath <Full path>\TopNavProvider.wsp
     Add-SPSolution -LiteralPath "<FullPath>\Sample Branding Package.wsp"
+    `
 * Navigate to Central Administration | System Settings | Manage Farm Solutions
 * Select the topnavprovider.wsp
 * Select Deploy Solution
