@@ -6,6 +6,7 @@ Welcome to the SPTopNav wiki!
 
     `
     Add-SPSolution -LiteralPath <Full path>\TopNavProvider.wsp
+
     Add-SPSolution -LiteralPath "<FullPath>\Sample Branding Package.wsp"
     `
 
